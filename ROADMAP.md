@@ -4,7 +4,7 @@
 
 ## 基礎直覺（遇到再補）
 
-- 🟨 基礎 01 光的偏振：從天線到單光子 → [notes/basics-01-polarization.md](notes/basics-01-polarization.md)
+- 🟨 基礎 01 光的偏振：從偏振片到單光子 → [notes/basics-01-polarization.md](notes/basics-01-polarization.md)
 
 ## 主線：量子通訊（依 Hajdušek & Van Meter《Quantum Communications》編排）
 
