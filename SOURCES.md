@@ -13,6 +13,8 @@
 
 ## 文獻
 
+授權欄「依 arXiv 授權」表示尚未逐篇查該 arXiv 版的授權；未確認前一律視為不可轉載。
+
 <!-- refs:start -->
 | Key | 文獻 | DOI | arXiv | PDF | 授權 | 備註 |
 |---|---|---|---|---|---|---|
@@ -39,4 +41,38 @@
 | Fein2019 | Y. Y. Fein et al., "Quantum superposition of molecules beyond 25 kDa," *Nature Physics* 15, 1242 (2019) | 10.1038/s41567-019-0663-9 | | | 出版商版權 | |
 | Tirole2023 | R. Tirole et al., "Double-slit time diffraction at optical frequencies," *Nature Physics* 19, 999 (2023) | 10.1038/s41567-023-01993-w | 2206.04362 | | arXiv 版 CC BY 4.0 ✅ | |
 | Fedoseev2025 | V. Fedoseev et al., "Coherent and incoherent light scattering by single-atom wave packets," *PRL* 135, 043601 (2025) | 10.1103/zwhd-1k2t | 2410.19671 | | arXiv 版 CC BY-NC-ND 4.0 | 後續預印本：Lin et al., arXiv:2507.19801 |
+| WoottersZurek1982 | W. K. Wootters, W. H. Zurek, "A single quantum cannot be cloned," *Nature* 299, 802 (1982) | 10.1038/299802a0 |  |  | 出版商版權 | 不可複製定理 |
+| Dieks1982 | D. Dieks, "Communication by EPR devices," *Phys. Lett. A* 92, 271 (1982) | 10.1016/0375-9601(82)90084-6 |  |  | 出版商版權 | 不可複製定理（獨立提出） |
+| BennettBrassard1984 | C. H. Bennett, G. Brassard, "Quantum cryptography: Public key distribution and coin tossing," Proc. IEEE ICCSSP, Bangalore, 175 (1984)；重刊 *Theor. Comput. Sci.* 560, 7 (2014) | 10.1016/j.tcs.2014.05.025 | 2003.06557 |  | 依 arXiv 授權 | BB84；DOI 為 2014 重刊版 |
+| Ekert1991 | A. K. Ekert, "Quantum cryptography based on Bell's theorem," *PRL* 67, 661 (1991) | 10.1103/PhysRevLett.67.661 |  |  | 出版商版權 | E91 |
+| Bennett1992 | C. H. Bennett et al., "Experimental quantum cryptography," *J. Cryptology* 5, 3 (1992) | 10.1007/BF00191318 |  |  | 出版商版權 | 第一個 QKD 原型，32 cm |
+| BennettWiesner1992 | C. H. Bennett, S. J. Wiesner, "Communication via one- and two-particle operators on Einstein-Podolsky-Rosen states," *PRL* 69, 2881 (1992) | 10.1103/PhysRevLett.69.2881 |  |  | 出版商版權 | 超密編碼 |
+| Bennett1993 | C. H. Bennett et al., "Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels," *PRL* 70, 1895 (1993) | 10.1103/PhysRevLett.70.1895 |  |  | 出版商版權 | 隱形傳態理論 |
+| Bouwmeester1997 | D. Bouwmeester et al., "Experimental quantum teleportation," *Nature* 390, 575 (1997) | 10.1038/37539 | 1901.11004 |  | 依 arXiv 授權 | arXiv 版為 2019 年補上傳 |
+| Briegel1998 | H.-J. Briegel, W. Dür, J. I. Cirac, P. Zoller, "Quantum repeaters: the role of imperfect local operations in quantum communication," *PRL* 81, 5932 (1998) | 10.1103/PhysRevLett.81.5932 | quant-ph/9803056 |  | 依 arXiv 授權 | arXiv 標題為〈Quantum repeaters for communication〉 |
+| ShorPreskill2000 | P. W. Shor, J. Preskill, "Simple proof of security of the BB84 quantum key distribution protocol," *PRL* 85, 441 (2000) | 10.1103/PhysRevLett.85.441 | quant-ph/0003004 |  | 依 arXiv 授權 |  |
+| Gisin2002 | N. Gisin, G. Ribordy, W. Tittel, H. Zbinden, "Quantum cryptography," *Rev. Mod. Phys.* 74, 145 (2002) | 10.1103/RevModPhys.74.145 | quant-ph/0101098 |  | 依 arXiv 授權 | B：回顧 |
+| Hwang2003 | W.-Y. Hwang, "Quantum key distribution with high loss: toward global secure communication," *PRL* 91, 057901 (2003) | 10.1103/PhysRevLett.91.057901 | quant-ph/0211153 |  | 依 arXiv 授權 | 誘騙態 |
+| LoMaChen2005 | H.-K. Lo, X. Ma, K. Chen, "Decoy state quantum key distribution," *PRL* 94, 230504 (2005) | 10.1103/PhysRevLett.94.230504 | quant-ph/0411004 |  | 依 arXiv 授權 | 誘騙態 |
+| Kimble2008 | H. J. Kimble, "The quantum internet," *Nature* 453, 1023 (2008) | 10.1038/nature07127 | 0806.4195 |  | 依 arXiv 授權 | B：回顧 |
+| Lydersen2010 | L. Lydersen et al., "Hacking commercial quantum cryptography systems by tailored bright illumination," *Nature Photonics* 4, 686 (2010) | 10.1038/nphoton.2010.214 | 1008.4593 |  | 依 arXiv 授權 |  |
+| LoCurtyQi2012 | H.-K. Lo, M. Curty, B. Qi, "Measurement-device-independent quantum key distribution," *PRL* 108, 130503 (2012) | 10.1103/PhysRevLett.108.130503 | 1109.1473 |  | 依 arXiv 授權 | MDI-QKD |
+| Hensen2015 | B. Hensen et al., "Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres," *Nature* 526, 682 (2015) | 10.1038/nature15759 | 1508.05949 |  | 依 arXiv 授權 |  |
+| Giustina2015 | M. Giustina et al., "Significant-loophole-free test of Bell's theorem with entangled photons," *PRL* 115, 250401 (2015) | 10.1103/PhysRevLett.115.250401 | 1511.03190 |  | 依 arXiv 授權 |  |
+| Shalm2015 | L. K. Shalm et al., "Strong loophole-free test of local realism," *PRL* 115, 250402 (2015) | 10.1103/PhysRevLett.115.250402 | 1511.03189 |  | 依 arXiv 授權 |  |
+| Yin2017 | J. Yin et al., "Satellite-based entanglement distribution over 1200 kilometers," *Science* 356, 1140 (2017) | 10.1126/science.aan3211 | 1707.01339 |  | 依 arXiv 授權 | 墨子號 |
+| Liao2017 | S.-K. Liao et al., "Satellite-to-ground quantum key distribution," *Nature* 549, 43 (2017) | 10.1038/nature23655 | 1707.00542 |  | 依 arXiv 授權 | 墨子號 |
+| Ren2017 | J.-G. Ren et al., "Ground-to-satellite quantum teleportation," *Nature* 549, 70 (2017) | 10.1038/nature23675 | 1707.00934 |  | 依 arXiv 授權 | 墨子號 |
+| Liao2018 | S.-K. Liao et al., "Satellite-relayed intercontinental quantum network," *PRL* 120, 030501 (2018) | 10.1103/PhysRevLett.120.030501 | 1801.04418 |  | 依 arXiv 授權 | 衛星為可信中繼 |
+| Boaron2018 | A. Boaron et al., "Secure quantum key distribution over 421 km of optical fiber," *PRL* 121, 190502 (2018) | 10.1103/PhysRevLett.121.190502 | 1807.03222 |  | 依 arXiv 授權 |  |
+| Lucamarini2018 | M. Lucamarini, Z. L. Yuan, J. F. Dynes, A. J. Shields, "Overcoming the rate–distance limit of quantum key distribution without quantum repeaters," *Nature* 557, 400 (2018) | 10.1038/s41586-018-0066-6 | 1811.06826 |  | 依 arXiv 授權 | 雙場 QKD |
+| Wehner2018 | S. Wehner, D. Elkouss, R. Hanson, "Quantum internet: A vision for the road ahead," *Science* 362, eaam9288 (2018) | 10.1126/science.aam9288 |  |  | 出版商版權 | B：回顧 |
+| Xu2020 | F. Xu, X. Ma, Q. Zhang, H.-K. Lo, J.-W. Pan, "Secure quantum key distribution with realistic devices," *Rev. Mod. Phys.* 92, 025002 (2020) | 10.1103/RevModPhys.92.025002 | 1903.09051 |  | 依 arXiv 授權 | B：回顧 |
+| Pirandola2020 | S. Pirandola et al., "Advances in quantum cryptography," *Adv. Opt. Photon.* 12, 1012 (2020) | 10.1364/AOP.361502 | 1906.01645 |  | 依 arXiv 授權 | B：回顧 |
+| Chen2021 | Y.-A. Chen et al., "An integrated space-to-ground quantum communication network over 4,600 kilometres," *Nature* 589, 214 (2021) | 10.1038/s41586-020-03093-8 |  |  | 出版商版權 | 摘要見 PubMed 33408416 |
+| Nadlinger2022 | D. P. Nadlinger et al., "Experimental quantum key distribution certified by Bell's theorem," *Nature* 607, 682 (2022) | 10.1038/s41586-022-04941-5 | 2109.14600 |  | 依 arXiv 授權 | DI-QKD |
+| Zhang2022 | W. Zhang et al., "A device-independent quantum key distribution system for distant users," *Nature* 607, 687 (2022) | 10.1038/s41586-022-04891-y | 2110.00575 |  | 依 arXiv 授權 | DI-QKD |
+| Liu2023 | Y. Liu et al., "Experimental twin-field quantum key distribution over 1000 km fiber distance," *PRL* 130, 210801 (2023) | 10.1103/PhysRevLett.130.210801 | 2303.15795 |  | 依 arXiv 授權 |  |
+| NSA2020 | U.S. NSA, "Quantum Key Distribution (QKD) and Quantum Cryptography (QC)" (2020) |  |  |  | 美國政府公開文件 | B：官方技術立場；https://www.nsa.gov/Cybersecurity/Post-Quantum-Cybersecurity-Resources/ （擋自動存取） |
+| ANSSI2024 | ANSSI, BSI, NLNCSA, Swedish Armed Forces, "Position Paper on Quantum Key Distribution" (2024) |  |  | | 政府公開文件 | B：官方技術立場；https://cyber.gouv.fr/en/publications/jointly-led-international-publications/position-paper-on-quantum-key-distribution/ （PDF 擋自動下載，請用瀏覽器） |
 <!-- refs:end -->
