@@ -20,6 +20,14 @@ description: Register references in SOURCES.md and download their free full text
    - 不要填非官方來源（課程網站、Scribd、ResearchGate 轉貼等）。
 3. 筆記中用 `[作者 年份]` 引用，並在筆記的「來源」段落附完整書目。
 
+## 收錄前的核對
+
+依 `README.md` 的「資料來源原則」：
+
+- C 級來源（新聞稿、科普、新聞）不得登記為依據；只能用來追查原始論文。B 級（News & Views、Viewpoints、回顧論文）可登記，備註標「評論」。
+- 用 Crossref 的 `is-referenced-by`／搜尋 `Comment on "<標題>"`（arXiv、期刊）檢查有無評論、更正或撤稿，有則寫進「備註」。
+- 只讀過摘要的，在筆記中註明。
+
 ## 下載
 
 ```bash
