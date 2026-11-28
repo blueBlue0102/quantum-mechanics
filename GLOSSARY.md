@@ -47,4 +47,4 @@
 | 漏洞 | loophole | 實驗不完美之處，讓區域實在論仍可能解釋結果（區域性、偵測、自由選擇） |
 | 偏振片 | polarizer | 只讓沿其軸向的電場分量通過的光學元件 |
 | 馬呂斯定律 | Malus's law | 通過偏振片的光強 = 原強度 × cos²θ |
-| 圓偏振 | circular polarization | 電場方向隨傳播旋轉的偏振（天線的圓極化） |
+| 圓偏振 | circular polarization | 電場方向隨傳播不斷旋轉的偏振 |
