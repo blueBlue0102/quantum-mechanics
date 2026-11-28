@@ -40,3 +40,8 @@
 | 暗計數 | dark count | 沒有光子時偵測器的誤觸發 |
 | 量子亂數產生器 | quantum random number generator (QRNG) | 利用量子測量的內在隨機性產生真亂數 |
 | 量子記憶體 | quantum memory | 暫存光子量子態的裝置，量子中繼器的核心 |
+| 隱變量 | hidden variables | 假設存在、能事先決定測量結果的未知變量 |
+| 區域實在論 | local realism | 「結果事先存在」＋「影響不超光速」兩個假設的組合；被貝爾測試排除 |
+| CHSH 不等式 | CHSH inequality | 最常用的貝爾不等式形式；古典上限 75%（遊戲版） |
+| Tsirelson 上限 | Tsirelson bound | 量子力學在 CHSH 遊戲能達到的最高勝率 ≈ 85.4% |
+| 漏洞 | loophole | 實驗不完美之處，讓區域實在論仍可能解釋結果（區域性、偵測、自由選擇） |

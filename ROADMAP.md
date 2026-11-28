@@ -64,7 +64,7 @@
 
 ## 五、量子的「怪」
 - ⬜ 16 糾纏
-- ⬜ 17 EPR 悖論與貝爾不等式
+- 🟨 17 EPR 悖論與貝爾不等式 → [notes/17-bell-inequality.md](notes/17-bell-inequality.md)
 - ⬜ 18 退相干
 - ⬜ 19 詮釋之爭：哥本哈根、多世界、隱變量、QBism…
 

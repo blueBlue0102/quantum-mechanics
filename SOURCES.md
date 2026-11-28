@@ -92,4 +92,11 @@
 | EkertQubitGuide | A. Ekert, T. Hosgood, A. Kay, C. Macchiavello, *Introduction to Quantum Information Science*（線上免費教科書） |  |  |  | 免費線上閱讀 | A：教科書；https://qubit.guide |
 | VidickWehnerOCW | T. Vidick, S. Wehner, *Quantum Cryptography* 課程講義（TU Delft OpenCourseWare） |  |  |  | CC BY-NC-SA 4.0 | A：教科書級講義；https://ocw.tudelft.nl/courses/quantum-cryptography/ ；正式書為 Cambridge UP 出版 |
 | Nobel2022 | The Nobel Prize in Physics 2022: A. Aspect, J. F. Clauser, A. Zeilinger, "for experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science" | | | | 公開資料 | B：官方；https://www.nobelprize.org/prizes/physics/2022/summary/ |
+| EPR1935 | A. Einstein, B. Podolsky, N. Rosen, "Can quantum-mechanical description of physical reality be considered complete?," *Phys. Rev.* 47, 777 (1935) | 10.1103/PhysRev.47.777 |  |  | 出版商版權 |  |
+| Bell1964 | J. S. Bell, "On the Einstein Podolsky Rosen paradox," *Physics Physique Fizika* 1, 195 (1964) | 10.1103/PhysicsPhysiqueFizika.1.195 |  |  | 出版商版權 |  |
+| CHSH1969 | J. F. Clauser, M. A. Horne, A. Shimony, R. A. Holt, "Proposed experiment to test local hidden-variable theories," *PRL* 23, 880 (1969) | 10.1103/PhysRevLett.23.880 |  |  | 出版商版權 |  |
+| FreedmanClauser1972 | S. J. Freedman, J. F. Clauser, "Experimental test of local hidden-variable theories," *PRL* 28, 938 (1972) | 10.1103/PhysRevLett.28.938 |  |  | 出版商版權 |  |
+| Tsirelson1980 | B. S. Cirel'son, "Quantum generalizations of Bell's inequality," *Lett. Math. Phys.* 4, 93 (1980) | 10.1007/BF00417500 |  |  | 出版商版權 |  |
+| Aspect1982 | A. Aspect, J. Dalibard, G. Roger, "Experimental test of Bell's inequalities using time-varying analyzers," *PRL* 49, 1804 (1982) | 10.1103/PhysRevLett.49.1804 |  |  | 出版商版權 |  |
+| Weihs1998 | G. Weihs et al., "Violation of Bell's inequality under strict Einstein locality conditions," *PRL* 81, 5039 (1998) | 10.1103/PhysRevLett.81.5039 |  |  | 出版商版權 |  |
 <!-- refs:end -->
