@@ -136,20 +136,20 @@
 - **[Feynman 1965]** R. P. Feynman, R. B. Leighton, M. Sands, *The Feynman Lectures on Physics*, Vol. III, Ch. 1 "Quantum Behavior" (Addison-Wesley, 1965). 線上免費版：https://www.feynmanlectures.caltech.edu/III_01.html
 - **[Taylor 1909]** G. I. Taylor, "Interference fringes with feeble light," *Proc. Camb. Phil. Soc.* **15**, 114 (1909).
 - **[Jönsson 1961]** C. Jönsson, "Elektroneninterferenzen an mehreren künstlich hergestellten Feinspalten," *Z. Phys.* **161**, 454–474 (1961). doi:10.1007/BF01342460
-- **[Grangier 1986]** P. Grangier, G. Roger, A. Aspect, "Experimental evidence for a photon anticorrelation effect on a beam splitter: a new light on single-photon interferences," *Europhys. Lett.* **1**, 173–179 (1986).
+- **[Grangier 1986]** P. Grangier, G. Roger, A. Aspect, "Experimental evidence for a photon anticorrelation effect on a beam splitter: a new light on single-photon interferences," *Europhys. Lett.* **1**, 173–179 (1986). doi:10.1209/0295-5075/1/4/004
 - **[Tonomura 1989]** A. Tonomura, J. Endo, T. Matsuda, T. Kawasaki, H. Ezawa, "Demonstration of single-electron buildup of an interference pattern," *Am. J. Phys.* **57**, 117 (1989). doi:10.1119/1.16104
 - **[Scully 1991]** M. O. Scully, B.-G. Englert, H. Walther, "Quantum optical tests of complementarity," *Nature* **351**, 111–116 (1991). doi:10.1038/351111a0
-- **[Englert 1996]** B.-G. Englert, "Fringe visibility and which-way information: an inequality," *Phys. Rev. Lett.* **77**, 2154 (1996).
+- **[Englert 1996]** B.-G. Englert, "Fringe visibility and which-way information: an inequality," *Phys. Rev. Lett.* **77**, 2154 (1996). doi:10.1103/PhysRevLett.77.2154
 - **[Dürr 1998]** S. Dürr, T. Nonn, G. Rempe, "Origin of quantum-mechanical complementarity probed by a 'which-way' experiment in an atom interferometer," *Nature* **395**, 33–37 (1998). doi:10.1038/25653
 - **[Arndt 1999]** M. Arndt, O. Nairz, J. Vos-Andreae, C. Keller, G. van der Zouw, A. Zeilinger, "Wave–particle duality of C60 molecules," *Nature* **401**, 680–682 (1999). doi:10.1038/44348
 - **[Kim 2000]** Y.-H. Kim, R. Yu, S. P. Kulik, Y. Shih, M. O. Scully, "Delayed 'choice' quantum eraser," *Phys. Rev. Lett.* **84**, 1 (2000). doi:10.1103/PhysRevLett.84.1 · arXiv:quant-ph/9903047
 - **[Walborn 2002]** S. P. Walborn, M. O. Terra Cunha, S. Pádua, C. H. Monken, "Double-slit quantum eraser," *Phys. Rev. A* **65**, 033818 (2002). doi:10.1103/PhysRevA.65.033818 · arXiv:quant-ph/0106078
 - **[Jacques 2007]** V. Jacques et al., "Experimental realization of Wheeler's delayed-choice gedanken experiment," *Science* **315**, 966 (2007). doi:10.1126/science.1136303 · arXiv:quant-ph/0610241
 - **[Sinha 2010]** U. Sinha, C. Couteau, T. Jennewein, R. Laflamme, G. Weihs, "Ruling out multi-order interference in quantum mechanics," *Science* **329**, 418–421 (2010). doi:10.1126/science.1190545
-- **[Kocsis 2011]** S. Kocsis et al., "Observing the average trajectories of single photons in a two-slit interferometer," *Science* **332**, 1170 (2011).
+- **[Kocsis 2011]** S. Kocsis et al., "Observing the average trajectories of single photons in a two-slit interferometer," *Science* **332**, 1170 (2011). doi:10.1126/science.1202218
 - **[Bach 2013]** R. Bach, D. Pope, S.-H. Liou, H. Batelaan, "Controlled double-slit electron diffraction," *New J. Phys.* **15**, 033018 (2013). doi:10.1088/1367-2630/15/3/033018 · arXiv:1210.6243
 - **[Fein 2019]** Y. Y. Fein et al., "Quantum superposition of molecules beyond 25 kDa," *Nature Physics* **15**, 1242–1245 (2019). doi:10.1038/s41567-019-0663-9
 - **[Tirole 2023]** R. Tirole et al., "Double-slit time diffraction at optical frequencies," *Nature Physics* **19**, 999–1002 (2023). doi:10.1038/s41567-023-01993-w · arXiv:2206.04362
-- **[Fedoseev 2025]** V. Fedoseev, H. Lin, Y.-K. Lu, Y. K. Lee, J. Lyu, W. Ketterle, "Coherent and incoherent light scattering by single-atom wave packets," *Phys. Rev. Lett.* (2025). doi:10.1103/zwhd-1k2t · arXiv:2410.19671 ⚠️ 卷號／頁碼待確認
+- **[Fedoseev 2025]** V. Fedoseev, H. Lin, Y.-K. Lu, Y. K. Lee, J. Lyu, W. Ketterle, "Coherent and incoherent light scattering by single-atom wave packets," *Phys. Rev. Lett.* **135**, 043601 (2025). doi:10.1103/zwhd-1k2t · arXiv:2410.19671
 
-> 驗證狀態：以上書目資訊已透過 2026-11-28 的搜尋比對過出版商、arXiv 或 ADS 紀錄；內文描述根據摘要與二手整理，尚未逐篇讀全文。
+> 驗證狀態：書目已透過 Crossref / arXiv 官方紀錄核對（2026-11-28），完整連結與授權見 [SOURCES.md](../SOURCES.md)。內文描述根據摘要與二手整理，尚未逐篇讀全文。
