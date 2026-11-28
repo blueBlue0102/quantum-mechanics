@@ -91,4 +91,5 @@
 | HajdusekVanMeter2023 | M. Hajdušek, R. Van Meter, *Quantum Communications*（慶應大學 Quantum Academy 教科書，草稿 v1，2023） |  | 2311.02367 |  | CC BY-SA 4.0 ✅ | A：教科書（未經同儕審查的草稿）；量子通訊學習主線 |
 | EkertQubitGuide | A. Ekert, T. Hosgood, A. Kay, C. Macchiavello, *Introduction to Quantum Information Science*（線上免費教科書） |  |  |  | 免費線上閱讀 | A：教科書；https://qubit.guide |
 | VidickWehnerOCW | T. Vidick, S. Wehner, *Quantum Cryptography* 課程講義（TU Delft OpenCourseWare） |  |  |  | CC BY-NC-SA 4.0 | A：教科書級講義；https://ocw.tudelft.nl/courses/quantum-cryptography/ ；正式書為 Cambridge UP 出版 |
+| Nobel2022 | The Nobel Prize in Physics 2022: A. Aspect, J. F. Clauser, A. Zeilinger, "for experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science" | | | | 公開資料 | B：官方；https://www.nobelprize.org/prizes/physics/2022/summary/ |
 <!-- refs:end -->
