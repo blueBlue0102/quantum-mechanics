@@ -28,3 +28,15 @@
 | 貝爾不等式 | Bell inequality | 任何區域實在論理論都必須滿足的相關性上限；量子力學會違反 |
 | 裝置無關 QKD | device-independent QKD (DI-QKD) | 不信任任何設備，靠貝爾違反保證安全 |
 | 後量子密碼 | post-quantum cryptography (PQC) | 能抵抗量子電腦的古典加密演算法 |
+| 量子位元 | qubit | 量子資訊的基本單位；除了 0、1 還能處於疊加態 |
+| 自由度 | degree of freedom | 光子上可用來編碼的性質：偏振、時間窗、相位、路徑、頻率 |
+| 時間窗編碼 | time-bin encoding | 用光子「早到／晚到」編碼，適合光纖 |
+| 弱同調脈衝 | weak coherent pulse | 衰減到平均不到一顆光子的雷射脈衝 |
+| 自發參量下轉換 | spontaneous parametric down-conversion (SPDC) | 非線性晶體把一顆光子分裂成一對（可糾纏）光子 |
+| 波片 | wave plate | 改變偏振的光學元件（半波片、四分之一波片） |
+| 分光鏡 / 偏振分光鏡 | beam splitter (BS) / polarizing beam splitter (PBS) | 依比例／依偏振把光分成兩路 |
+| 雪崩光二極體 | avalanche photodiode (APD) | 蓋格模式下可偵測單光子的半導體偵測器 |
+| 超導奈米線單光子偵測器 | superconducting nanowire single-photon detector (SNSPD) | 高效率、低雜訊、需低溫的單光子偵測器 |
+| 暗計數 | dark count | 沒有光子時偵測器的誤觸發 |
+| 量子亂數產生器 | quantum random number generator (QRNG) | 利用量子測量的內在隨機性產生真亂數 |
+| 量子記憶體 | quantum memory | 暫存光子量子態的裝置，量子中繼器的核心 |

@@ -75,4 +75,17 @@
 | Liu2023 | Y. Liu et al., "Experimental twin-field quantum key distribution over 1000 km fiber distance," *PRL* 130, 210801 (2023) | 10.1103/PhysRevLett.130.210801 | 2303.15795 |  | 依 arXiv 授權 |  |
 | NSA2020 | U.S. NSA, "Quantum Key Distribution (QKD) and Quantum Cryptography (QC)" (2020) |  |  |  | 美國政府公開文件 | B：官方技術立場；https://www.nsa.gov/Cybersecurity/Post-Quantum-Cybersecurity-Resources/ （擋自動存取） |
 | ANSSI2024 | ANSSI, BSI, NLNCSA, Swedish Armed Forces, "Position Paper on Quantum Key Distribution" (2024) |  |  | | 政府公開文件 | B：官方技術立場；https://cyber.gouv.fr/en/publications/jointly-led-international-publications/position-paper-on-quantum-key-distribution/ （PDF 擋自動下載，請用瀏覽器） |
+| Kwiat1995 | P. G. Kwiat et al., "New high-intensity source of polarization-entangled photon pairs," *PRL* 75, 4337 (1995) | 10.1103/PhysRevLett.75.4337 |  |  | 出版商版權 | SPDC 偏振糾纏源 |
+| Brendel1999 | J. Brendel, N. Gisin, W. Tittel, H. Zbinden, "Pulsed energy-time entangled twin-photon source for quantum communication," *PRL* 82, 2594 (1999) | 10.1103/PhysRevLett.82.2594 | quant-ph/9809034 |  | 依 arXiv 授權 | 時間窗編碼 |
+| Brassard2000 | G. Brassard, N. Lütkenhaus, T. Mor, B. C. Sanders, "Limitations on practical quantum cryptography," *PRL* 85, 1330 (2000) | 10.1103/PhysRevLett.85.1330 | quant-ph/9911054 |  | 依 arXiv 授權 | 光子數分離攻擊；arXiv 標題為〈Security aspects of practical quantum cryptography〉 |
+| Goltsman2001 | G. N. Gol'tsman et al., "Picosecond superconducting single-photon optical detector," *Appl. Phys. Lett.* 79, 705 (2001) | 10.1063/1.1388868 |  |  | 出版商版權 | SNSPD 首次展示 |
+| Kok2007 | P. Kok et al., "Linear optical quantum computing with photonic qubits," *Rev. Mod. Phys.* 79, 135 (2007) | 10.1103/RevModPhys.79.135 | quant-ph/0512071 |  | 依 arXiv 授權 | B：回顧 |
+| Hadfield2009 | R. H. Hadfield, "Single-photon detectors for optical quantum information applications," *Nature Photonics* 3, 696 (2009) | 10.1038/nphoton.2009.230 |  |  | 出版商版權 | B：回顧 |
+| Lvovsky2009 | A. I. Lvovsky, B. C. Sanders, W. Tittel, "Optical quantum memory," *Nature Photonics* 3, 706 (2009) | 10.1038/nphoton.2009.231 | 1002.4659 |  | 依 arXiv 授權 | B：回顧 |
+| OBrien2009 | J. L. O'Brien, A. Furusawa, J. Vučković, "Photonic quantum technologies," *Nature Photonics* 3, 687 (2009) | 10.1038/nphoton.2009.229 | 1003.3928 |  | 依 arXiv 授權 | B：回顧 |
+| Eisaman2011 | M. D. Eisaman, J. Fan, A. Migdall, S. V. Polyakov, "Invited review article: Single-photon sources and detectors," *Rev. Sci. Instrum.* 82, 071101 (2011) | 10.1063/1.3610677 |  |  | 出版商版權 | B：回顧 |
+| Natarajan2012 | C. M. Natarajan, M. G. Tanner, R. H. Hadfield, "Superconducting nanowire single-photon detectors: physics and applications," *Supercond. Sci. Technol.* 25, 063001 (2012) | 10.1088/0953-2048/25/6/063001 | 1204.5560 |  | 依 arXiv 授權 | B：回顧 |
+| HerreroCollantes2017 | M. Herrero-Collantes, J. C. Garcia-Escartin, "Quantum random number generators," *Rev. Mod. Phys.* 89, 015004 (2017) | 10.1103/RevModPhys.89.015004 | 1604.03304 |  | 依 arXiv 授權 | B：回顧 |
+| Senellart2017 | P. Senellart, G. Solomon, A. White, "High-performance semiconductor quantum-dot single-photon sources," *Nature Nanotechnology* 12, 1026 (2017) | 10.1038/nnano.2017.218 |  |  | 出版商版權 | B：回顧 |
+| Flamini2019 | F. Flamini, N. Spagnolo, F. Sciarrino, "Photonic quantum information processing: a review," *Rep. Prog. Phys.* 82, 016001 (2019) | 10.1088/1361-6633/aad5b2 | 1803.02790 |  | 依 arXiv 授權 | B：回顧 |
 <!-- refs:end -->

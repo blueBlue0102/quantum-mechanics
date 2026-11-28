@@ -35,5 +35,6 @@
 
 ## 六、延伸
 - 🟨 20 量子通訊（QKD、隱形傳態、量子網路）→ [notes/20-quantum-communication.md](notes/20-quantum-communication.md)
+  - 🟨 20a 量子通訊的物理零件 → [notes/20a-quantum-communication-hardware.md](notes/20a-quantum-communication-hardware.md)
 - ⬜ 21 量子計算（量子位元、量子閘、演算法、現有硬體）
 - ⬜ 22 量子場論是什麼（概念層次）
