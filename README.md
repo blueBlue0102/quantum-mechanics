@@ -28,6 +28,20 @@ papers/         本地 PDF，不進 git（版權）
 
 ## 資料來源原則
 
+### 主張分級：什麼需要引用
+
+| 主張類型 | 例子 | 要求 |
+|---|---|---|
+| 教科書層級的原理 | 波片怎麼轉偏振、分光鏡做什麼、光纖會衰減 | 不需逐條引用；有疑義時查標準教科書 |
+| 具體實驗、數字、紀錄、「第一個」 | 「1002 km 光纖 QKD」「2010 年攻破商用系統」 | **必須**引用原始論文 |
+| 有爭議或會被誤傳的說法 | 延遲選擇擦除器、QKD 是否值得部署 | 原始論文＋評論／後續研究，註明爭議 |
+
+標準教科書（A 級，查原理用）：
+- E. Hecht, *Optics*, 5th ed. (Pearson, 2017)：古典光學
+- B. E. A. Saleh, M. C. Teich, *Fundamentals of Photonics*, 3rd ed. (Wiley, 2019)：光電元件、光纖、偵測器
+- M. A. Nielsen, I. L. Chuang, *Quantum Computation and Quantum Information*, 10th anniversary ed. (Cambridge, 2010)：量子資訊
+- R. P. Feynman et al., *The Feynman Lectures on Physics*, Vol. III（Caltech 官方免費線上版）：量子力學入門
+
 ### 來源分級
 
 | 等級 | 類型 | 用途 |
