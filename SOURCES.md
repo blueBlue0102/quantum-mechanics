@@ -99,4 +99,6 @@
 | Tsirelson1980 | B. S. Cirel'son, "Quantum generalizations of Bell's inequality," *Lett. Math. Phys.* 4, 93 (1980) | 10.1007/BF00417500 |  |  | 出版商版權 |  |
 | Aspect1982 | A. Aspect, J. Dalibard, G. Roger, "Experimental test of Bell's inequalities using time-varying analyzers," *PRL* 49, 1804 (1982) | 10.1103/PhysRevLett.49.1804 |  |  | 出版商版權 |  |
 | Weihs1998 | G. Weihs et al., "Violation of Bell's inequality under strict Einstein locality conditions," *PRL* 81, 5039 (1998) | 10.1103/PhysRevLett.81.5039 |  |  | 出版商版權 |  |
+| Bell1966 | J. S. Bell, "On the problem of hidden variables in quantum mechanics," *Rev. Mod. Phys.* 38, 447 (1966) | 10.1103/RevModPhys.38.447 | | | 出版商版權 | 含單一粒子的隱變量模型 |
+| Pironio2010 | S. Pironio et al., "Random numbers certified by Bell's theorem," *Nature* 464, 1021 (2010) | 10.1038/nature09008 | 0911.3427 | | 依 arXiv 授權 | 有未經審查的 arXiv 評論：1501.03581 |
 <!-- refs:end -->
