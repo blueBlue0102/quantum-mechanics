@@ -17,9 +17,14 @@
 | Key | 文獻 | DOI | arXiv | PDF | 授權 | 備註 |
 |---|---|---|---|---|---|---|
 | Feynman1965 | Feynman, Leighton, Sands, *The Feynman Lectures on Physics* Vol. III Ch. 1 (1965) | | | | © Caltech，官方免費線上閱讀 | https://www.feynmanlectures.caltech.edu/III_01.html |
+| Young1802 | T. Young, "The Bakerian Lecture: On the theory of light and colours," *Phil. Trans. R. Soc. Lond.* 92, 12–48 (1802) | 10.1098/rstl.1802.0004 | | | 公有領域（年代）；Royal Society 官網可免費閱讀，但擋自動下載 | 提出光的干涉原理 |
+| Young1804 | T. Young, "The Bakerian Lecture: Experiments and calculations relative to physical optics," *Phil. Trans. R. Soc. Lond.* 94, 1–16 (1804)，1803-11-24 宣讀 | 10.1098/rstl.1804.0001 | | | 公有領域（年代）；Royal Society 官網可免費閱讀，但擋自動下載 | 用細卡片把一道光分成兩半，不是雙狹縫 |
+| Young1807 | T. Young, *A Course of Lectures on Natural Philosophy and the Mechanical Arts* (London, 1807) | | | | 公有領域（年代） | 雙狹縫（兩個小孔或細縫）第一次出現在文字中；掃描本見 Internet Archive / Biodiversity Heritage Library |
+| Mollon2002 | J. D. Mollon, "The origins of the concept of interference," *Phil. Trans. R. Soc. A* 360, 807–819 (2002) | 10.1098/rsta.2001.0968 | | | 出版商版權 | 科學史論文：楊氏干涉概念的起源 |
 | Taylor1909 | G. I. Taylor, "Interference fringes with feeble light," *Proc. Camb. Phil. Soc.* 15, 114 (1909) | | | | 公有領域（年代） | 未找到可靠線上版本 |
 | Jonsson1961 | C. Jönsson, "Elektroneninterferenzen an mehreren künstlich hergestellten Feinspalten," *Z. Phys.* 161, 454 (1961) | 10.1007/BF01342460 | | | 出版商版權 | 德文 |
 | Grangier1986 | P. Grangier, G. Roger, A. Aspect, "Experimental evidence for a photon anticorrelation effect on a beam splitter," *Europhys. Lett.* 1, 173 (1986) | 10.1209/0295-5075/1/4/004 | | | 出版商版權 | |
+| Merli1976 | P. G. Merli, G. F. Missiroli, G. Pozzi, "On the statistical aspect of electron interference phenomena," *Am. J. Phys.* 44, 306–307 (1976) | 10.1119/1.10184 | | | 出版商版權 | 低強度電子逐顆累積條紋（早於 Tonomura） |
 | Tonomura1989 | A. Tonomura et al., "Demonstration of single-electron buildup of an interference pattern," *Am. J. Phys.* 57, 117 (1989) | 10.1119/1.16104 | | | 出版商版權 | |
 | Scully1991 | M. O. Scully, B.-G. Englert, H. Walther, "Quantum optical tests of complementarity," *Nature* 351, 111 (1991) | 10.1038/351111a0 | | | 出版商版權 | |
 | Englert1996 | B.-G. Englert, "Fringe visibility and which-way information: an inequality," *PRL* 77, 2154 (1996) | 10.1103/PhysRevLett.77.2154 | | | 出版商版權 | |

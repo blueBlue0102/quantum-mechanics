@@ -10,6 +10,40 @@
 
 ---
 
+## 0. 歷史釐清：「楊氏雙狹縫實驗」到底是哪個實驗？
+
+科普文說的「雙狹縫實驗」其實混合了**三件不同的事**，沒有單一一篇「原始論文」同時涵蓋它們：
+
+### (a) 楊格本人的實驗（1801–1807，古典光學）
+
+- 證明的是**光是波**（干涉），**和量子力學無關**。那時還沒有光子的概念。
+- **1802**：楊格在皇家學會的講座中提出光的「干涉原理」 [Young 1802]。
+- **1803 年宣讀、1804 年刊出**：他用一張很薄的卡片，把一道陽光分成從兩側經過的兩半，看到干涉條紋。這是真正發表在期刊上的實驗，但**不是兩條縫** [Young 1804]。
+- **1807**：「兩個小孔或細縫」的版本第一次出現在文字中，是在他的講義書 [Young 1807] 裡，不是期刊論文。
+- ⚠️ 常見說法「楊格 1801 年做了雙狹縫實驗」缺乏直接文獻證據。科學史學者對他是否真的照書上描述做過雙狹縫有不同看法，可確定的是雙孔／雙縫描述最早見於 1807 年的講義 [Mollon 2002]。
+
+### (b) 「一次一個粒子」的量子版本（思想實驗）
+
+- 科普文說的「電子一個一個射過去」「偷看就沒有條紋」，主要來自**費曼的教科書** [Feynman 1965]。它是**思想實驗**：費曼在書中明說這個實驗「從來沒有照這個方式做過」，因為儀器得做到不切實際的小。
+- 「觀察哪條縫就沒條紋」這段，很長時間都只是思想實驗，後來才由第 3 節的各種實驗分別實現。
+
+### (c) 真正做出來的量子版本（分散在多篇論文）
+
+| 年份 | 做了什麼 | 來源 |
+|---|---|---|
+| 1909 | 極弱的光拍出干涉條紋（但不足以證明是單光子） | [Taylor 1909] |
+| 1961 | 第一次用真實的人造狹縫做電子雙縫干涉（電子束，不是一次一個） | [Jönsson 1961] |
+| 1976 | 低強度電子逐顆累積出條紋（用電子雙稜鏡） | [Merli 1976] |
+| 1986 | 真正的單光子源：證明不分身，又能干涉 | [Grangier 1986] |
+| 1989 | 單電子累積成條紋的經典影像（電子雙稜鏡） | [Tonomura 1989] |
+| 2013 | 真實雙縫加上可控制的遮罩，完整實現費曼的思想實驗 | [Bach 2013] |
+
+- 2002 年《Physics World》讀者票選「最美的物理實驗」，第一名是「**電子**的雙狹縫干涉」，楊格的光學雙縫也進了前十。票選者指的是這個概念，而不是某一篇特定論文。
+
+**結論**：當有人說「楊氏雙狹縫實驗證明了量子的奇怪」，比較精確的說法應該是：「楊格的實驗證明光會干涉（古典）；量子版的單粒子雙縫最早是費曼的思想實驗，後來由 1970–2010 年代的多個實驗分別實現。」
+
+---
+
 ## 1. 基本版：先搞清楚「怪」在哪
 
 三種情境對比：
@@ -134,8 +168,13 @@
 ## 來源
 
 - **[Feynman 1965]** R. P. Feynman, R. B. Leighton, M. Sands, *The Feynman Lectures on Physics*, Vol. III, Ch. 1 "Quantum Behavior" (Addison-Wesley, 1965). 線上免費版：https://www.feynmanlectures.caltech.edu/III_01.html
+- **[Young 1802]** T. Young, "The Bakerian Lecture: On the theory of light and colours," *Phil. Trans. R. Soc. Lond.* **92**, 12–48 (1802). doi:10.1098/rstl.1802.0004
+- **[Young 1804]** T. Young, "The Bakerian Lecture: Experiments and calculations relative to physical optics," *Phil. Trans. R. Soc. Lond.* **94**, 1–16 (1804). doi:10.1098/rstl.1804.0001
+- **[Young 1807]** T. Young, *A Course of Lectures on Natural Philosophy and the Mechanical Arts* (London, 1807).
+- **[Mollon 2002]** J. D. Mollon, "The origins of the concept of interference," *Phil. Trans. R. Soc. A* **360**, 807–819 (2002). doi:10.1098/rsta.2001.0968
 - **[Taylor 1909]** G. I. Taylor, "Interference fringes with feeble light," *Proc. Camb. Phil. Soc.* **15**, 114 (1909).
 - **[Jönsson 1961]** C. Jönsson, "Elektroneninterferenzen an mehreren künstlich hergestellten Feinspalten," *Z. Phys.* **161**, 454–474 (1961). doi:10.1007/BF01342460
+- **[Merli 1976]** P. G. Merli, G. F. Missiroli, G. Pozzi, "On the statistical aspect of electron interference phenomena," *Am. J. Phys.* **44**, 306–307 (1976). doi:10.1119/1.10184
 - **[Grangier 1986]** P. Grangier, G. Roger, A. Aspect, "Experimental evidence for a photon anticorrelation effect on a beam splitter: a new light on single-photon interferences," *Europhys. Lett.* **1**, 173–179 (1986). doi:10.1209/0295-5075/1/4/004
 - **[Tonomura 1989]** A. Tonomura, J. Endo, T. Matsuda, T. Kawasaki, H. Ezawa, "Demonstration of single-electron buildup of an interference pattern," *Am. J. Phys.* **57**, 117 (1989). doi:10.1119/1.16104
 - **[Scully 1991]** M. O. Scully, B.-G. Englert, H. Walther, "Quantum optical tests of complementarity," *Nature* **351**, 111–116 (1991). doi:10.1038/351111a0
