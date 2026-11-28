@@ -7,7 +7,7 @@
 教科書：arXiv:2311.02367（CC BY-SA 4.0，免費），本地 `papers/HajdusekVanMeter2023.pdf`。每章讀完整理成一篇筆記；已有的筆記對應如下。
 
 **Part I 量子力學基礎**
-- ⬜ QC01 導論：從類比到數位、位元作為積木、量子時代的安全
+- 🟨 QC01 導論：從類比到數位、位元作為積木、量子時代的安全 → [notes/qc01-introduction.md](notes/qc01-introduction.md)
 - ⬜ QC02 量子態：量子位元、么正操作、測量、多量子位元
 - ⬜ QC03 純態與混合態：雜訊、密度矩陣、保真度
 - ⬜ QC04 糾纏：CHSH 遊戲、貝爾態、SPDC、糾纏作為資源
