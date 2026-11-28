@@ -88,4 +88,7 @@
 | HerreroCollantes2017 | M. Herrero-Collantes, J. C. Garcia-Escartin, "Quantum random number generators," *Rev. Mod. Phys.* 89, 015004 (2017) | 10.1103/RevModPhys.89.015004 | 1604.03304 |  | 依 arXiv 授權 | B：回顧 |
 | Senellart2017 | P. Senellart, G. Solomon, A. White, "High-performance semiconductor quantum-dot single-photon sources," *Nature Nanotechnology* 12, 1026 (2017) | 10.1038/nnano.2017.218 |  |  | 出版商版權 | B：回顧 |
 | Flamini2019 | F. Flamini, N. Spagnolo, F. Sciarrino, "Photonic quantum information processing: a review," *Rep. Prog. Phys.* 82, 016001 (2019) | 10.1088/1361-6633/aad5b2 | 1803.02790 |  | 依 arXiv 授權 | B：回顧 |
+| HajdusekVanMeter2023 | M. Hajdušek, R. Van Meter, *Quantum Communications*（慶應大學 Quantum Academy 教科書，草稿 v1，2023） |  | 2311.02367 |  | CC BY-SA 4.0 ✅ | A：教科書（未經同儕審查的草稿）；量子通訊學習主線 |
+| EkertQubitGuide | A. Ekert, T. Hosgood, A. Kay, C. Macchiavello, *Introduction to Quantum Information Science*（線上免費教科書） |  |  |  | 免費線上閱讀 | A：教科書；https://qubit.guide |
+| VidickWehnerOCW | T. Vidick, S. Wehner, *Quantum Cryptography* 課程講義（TU Delft OpenCourseWare） |  |  |  | CC BY-NC-SA 4.0 | A：教科書級講義；https://ocw.tudelft.nl/courses/quantum-cryptography/ ；正式書為 Cambridge UP 出版 |
 <!-- refs:end -->
