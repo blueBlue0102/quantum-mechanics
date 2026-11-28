@@ -45,3 +45,6 @@
 | CHSH 不等式 | CHSH inequality | 最常用的貝爾不等式形式；古典上限 75%（遊戲版） |
 | Tsirelson 上限 | Tsirelson bound | 量子力學在 CHSH 遊戲能達到的最高勝率 ≈ 85.4% |
 | 漏洞 | loophole | 實驗不完美之處，讓區域實在論仍可能解釋結果（區域性、偵測、自由選擇） |
+| 偏振片 | polarizer | 只讓沿其軸向的電場分量通過的光學元件 |
+| 馬呂斯定律 | Malus's law | 通過偏振片的光強 = 原強度 × cos²θ |
+| 圓偏振 | circular polarization | 電場方向隨傳播旋轉的偏振（天線的圓極化） |

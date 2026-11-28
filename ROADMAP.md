@@ -2,6 +2,10 @@
 
 > 目前採「應用優先」：先從已確實實現的技術（量子通訊 → 量子計算）切入，遇到需要的基礎概念再回頭補。
 
+## 基礎直覺（遇到再補）
+
+- 🟨 基礎 01 光的偏振：從天線到單光子 → [notes/basics-01-polarization.md](notes/basics-01-polarization.md)
+
 ## 主線：量子通訊（依 Hajdušek & Van Meter《Quantum Communications》編排）
 
 教科書：arXiv:2311.02367（CC BY-SA 4.0，免費），本地 `papers/HajdusekVanMeter2023.pdf`。每章讀完整理成一篇筆記；已有的筆記對應如下。
