@@ -103,4 +103,11 @@
 | Pironio2010 | S. Pironio et al., "Random numbers certified by Bell's theorem," *Nature* 464, 1021 (2010) | 10.1038/nature09008 | 0911.3427 | | 依 arXiv 授權 | 有未經審查的 arXiv 評論：1501.03581 |
 | Dehlinger2002 | D. Dehlinger, M. W. Mitchell, "Entangled photons, nonlocality, and Bell inequalities in the undergraduate laboratory," *Am. J. Phys.* 70, 903 (2002) | 10.1119/1.1498860 | | | 出版商版權 | 大學部教學實驗 |
 | IBMCHSH | IBM Quantum, "CHSH inequality" tutorial | | | | 廠商文件 | C：操作指引；https://quantum.cloud.ibm.com/docs/tutorials/chsh-inequality |
+| Tittel1998 | W. Tittel et al., "Violation of Bell inequalities by photons more than 10 km apart," *PRL* 81, 3563 (1998) | 10.1103/PhysRevLett.81.3563 | quant-ph/9806043 |  | 依 arXiv 授權 | 能量-時間糾纏 |
+| Rowe2001 | M. A. Rowe et al., "Experimental violation of a Bell's inequality with efficient detection," *Nature* 409, 791 (2001) | 10.1038/35057215 |  |  | 出版商版權 | 離子；首次堵偵測漏洞 |
+| Matsukevich2008 | D. N. Matsukevich et al., "Bell inequality violation with two remote atomic qubits," *PRL* 100, 150404 (2008) | 10.1103/PhysRevLett.100.150404 | 0801.2184 |  | 依 arXiv 授權 | 兩個分開的離子阱 |
+| Ansmann2009 | M. Ansmann et al., "Violation of Bell's inequality in Josephson phase qubits," *Nature* 461, 504 (2009) | 10.1038/nature08363 | 0911.4009 |  | 依 arXiv 授權 | 超導，同一晶片 |
+| Rosenfeld2017 | W. Rosenfeld et al., "Event-ready Bell test using entangled atoms simultaneously closing detection and locality loopholes," *PRL* 119, 010402 (2017) | 10.1103/PhysRevLett.119.010402 | 1611.04604 |  | 依 arXiv 授權 | 原子，398 m |
+| Storz2023 | S. Storz et al., "Loophole-free Bell inequality violation with superconducting circuits," *Nature* 617, 265 (2023) | 10.1038/s41586-023-05885-0 |  |  | 出版商版權 | 超導，30 m，無漏洞 |
+| Hasegawa2003 | Y. Hasegawa et al., "Violation of a Bell-like inequality in single-neutron interferometry," *Nature* 425, 45 (2003) | 10.1038/nature01881 |  |  | 出版商版權 | 單粒子內部，非區域性測試 |
 <!-- refs:end -->

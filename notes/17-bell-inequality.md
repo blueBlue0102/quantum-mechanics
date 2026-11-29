@@ -160,6 +160,33 @@
 - **偵測**：用高效率偵測器，讓「沒量到」的光子比例小到不可能靠挑樣本湊出結果。
 - Hensen 2015 改用鑽石中的**電子自旋**當量子位元，讀取效率極高，所以從根本上沒有偵測漏洞。代價是每一輪都要先「預告式」地成功建立糾纏，輪數很少。
 
+## 4.6 只能用光的偏振嗎？不是
+
+偏振只是最方便的一種。貝爾測試需要的是**兩個相距遙遠、彼此糾纏、各自有兩種結果可以量的東西**。實驗上已經用過很多種：
+
+| 載體 | 「兩種結果」是什麼 | 代表實驗 | 重點 |
+|---|---|---|---|
+| 光子的**偏振** | 通過／被擋 | Aspect 1982、Weihs 1998、Giustina 2015、Shalm 2015 | 最常用；光子容易飛遠，堵**區域性漏洞**方便 |
+| 光子的**抵達時間**（能量-時間糾纏） | 早到／晚到 | Tittel 1998：光纖中相距 10 km 以上 [Tittel 1998] | 適合光纖，因為光纖會擾亂偏振 |
+| **離子**（被電場困住的帶電原子）的能階 | 亮／暗（照雷射會不會發光） | Rowe 2001 [Rowe 2001]；Matsukevich 2008：兩顆離子分處兩個裝置 [Matsukevich 2008] | 讀取幾乎不漏，**第一次堵住偵測漏洞**；但 2001 年兩顆離子只相距幾微米 |
+| 鑽石中的**電子自旋** | 上／下 | Hensen 2015，相距 1.3 km [Hensen 2015] | 2015 年第一個無漏洞測試，用的**不是**偏振 |
+| 中性**原子**的自旋 | 上／下 | Rosenfeld 2017：相距 398 m，同時堵住偵測與區域性漏洞，S = 2.221 ± 0.033 [Rosenfeld 2017] | 物質粒子的無漏洞測試 |
+| **超導電路**（量子電腦晶片的量子位元） | 0／1 | Ansmann 2009：同一晶片 [Ansmann 2009]；Storz 2023：相距 30 m 的兩台冰箱，無漏洞 [Storz 2023] | 和 IBM 等量子電腦是同一類技術 |
+
+### 光子還是少不了
+
+- 遠距離的物質粒子（電子自旋、原子、超導電路）**彼此不會直接碰面**。實驗做法是：
+  1. 每個粒子各發出一顆光子，讓它和光子糾纏；
+  2. 兩顆光子在中間相遇、一起測量；
+  3. 測量成功時，兩邊的粒子就變成彼此糾纏（**糾纏交換**，QC11–QC12 會講）。
+- 所以這些實驗裡，光子負責「**送糾纏**」，被拿來量貝爾的是物質粒子本身。
+- 物質粒子的好處是讀取幾乎不會漏，所以沒有偵測漏洞；代價是建立糾纏很慢，Hensen 2015 只做了 245 輪。
+
+### 一個要小心的例子
+
+- Hasegawa 2003 在**單一個中子**身上，量「走哪條路」和「自旋」兩種性質，違反了「類貝爾」不等式 [Hasegawa 2003]。
+- 這測的是同一顆粒子內部兩種性質的關係，**不是**兩顆相距遙遠的粒子，所以它排除的不是區域實在論，而是另一類隱變量模型。標題中的 "Bell-like" 就是這個意思。
+
 ---
 
 ## 5. 為什麼對量子通訊重要？
@@ -196,5 +223,12 @@
 - **[Tsirelson 1980]** B. S. Cirel'son, "Quantum generalizations of Bell's inequality," *Lett. Math. Phys.* **4**, 93 (1980). doi:10.1007/BF00417500
 - **[Aspect 1982]** A. Aspect, J. Dalibard, G. Roger, "Experimental test of Bell's inequalities using time-varying analyzers," *Phys. Rev. Lett.* **49**, 1804 (1982). doi:10.1103/PhysRevLett.49.1804
 - **[Weihs 1998]** G. Weihs, T. Jennewein, C. Simon, H. Weinfurter, A. Zeilinger, "Violation of Bell's inequality under strict Einstein locality conditions," *Phys. Rev. Lett.* **81**, 5039 (1998). doi:10.1103/PhysRevLett.81.5039
+- **[Tittel 1998]** W. Tittel, J. Brendel, H. Zbinden, N. Gisin, "Violation of Bell inequalities by photons more than 10 km apart," *Phys. Rev. Lett.* **81**, 3563 (1998). doi:10.1103/PhysRevLett.81.3563
+- **[Rowe 2001]** M. A. Rowe et al., "Experimental violation of a Bell's inequality with efficient detection," *Nature* **409**, 791 (2001). doi:10.1038/35057215
+- **[Matsukevich 2008]** D. N. Matsukevich et al., "Bell inequality violation with two remote atomic qubits," *Phys. Rev. Lett.* **100**, 150404 (2008). doi:10.1103/PhysRevLett.100.150404
+- **[Ansmann 2009]** M. Ansmann et al., "Violation of Bell's inequality in Josephson phase qubits," *Nature* **461**, 504 (2009). doi:10.1038/nature08363
+- **[Rosenfeld 2017]** W. Rosenfeld et al., "Event-ready Bell test using entangled atoms simultaneously closing detection and locality loopholes," *Phys. Rev. Lett.* **119**, 010402 (2017). doi:10.1103/PhysRevLett.119.010402
+- **[Storz 2023]** S. Storz et al., "Loophole-free Bell inequality violation with superconducting circuits," *Nature* **617**, 265 (2023). doi:10.1038/s41586-023-05885-0
+- **[Hasegawa 2003]** Y. Hasegawa et al., "Violation of a Bell-like inequality in single-neutron interferometry," *Nature* **425**, 45 (2003). doi:10.1038/nature01881
 - 沿用 [SOURCES.md](../SOURCES.md)：Hensen2015、Giustina2015、Shalm2015、Nobel2022、Ekert1991、Nadlinger2022、Zhang2022。
 - CHSH 遊戲的推導與 cos² 相關性屬教科書層級（見 Nielsen & Chuang；Hajdušek & Van Meter Ch. 4）。
