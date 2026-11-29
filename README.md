@@ -11,7 +11,7 @@ ROADMAP.md      學習路線與進度
 QUESTIONS.md    討論中冒出的疑問（待解 / 已解）
 GLOSSARY.md     名詞對照（中文 / English / 一句話解釋）
 SOURCES.md      參考文獻總表（DOI、arXiv、授權）
-scripts/        工具腳本（fetch_papers.py：下載免費全文到 papers/）
+scripts/        工具腳本（fetch_papers.py：下載免費全文；chsh_demo.py：CHSH 遊戲示範）
 papers/         本地 PDF，不進 git（版權）
 ```
 

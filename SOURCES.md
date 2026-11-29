@@ -101,4 +101,6 @@
 | Weihs1998 | G. Weihs et al., "Violation of Bell's inequality under strict Einstein locality conditions," *PRL* 81, 5039 (1998) | 10.1103/PhysRevLett.81.5039 |  |  | 出版商版權 |  |
 | Bell1966 | J. S. Bell, "On the problem of hidden variables in quantum mechanics," *Rev. Mod. Phys.* 38, 447 (1966) | 10.1103/RevModPhys.38.447 | | | 出版商版權 | 含單一粒子的隱變量模型 |
 | Pironio2010 | S. Pironio et al., "Random numbers certified by Bell's theorem," *Nature* 464, 1021 (2010) | 10.1038/nature09008 | 0911.3427 | | 依 arXiv 授權 | 有未經審查的 arXiv 評論：1501.03581 |
+| Dehlinger2002 | D. Dehlinger, M. W. Mitchell, "Entangled photons, nonlocality, and Bell inequalities in the undergraduate laboratory," *Am. J. Phys.* 70, 903 (2002) | 10.1119/1.1498860 | | | 出版商版權 | 大學部教學實驗 |
+| IBMCHSH | IBM Quantum, "CHSH inequality" tutorial | | | | 廠商文件 | C：操作指引；https://quantum.cloud.ibm.com/docs/tutorials/chsh-inequality |
 <!-- refs:end -->

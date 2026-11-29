@@ -48,3 +48,5 @@
 | 偏振片 | polarizer | 只讓沿其軸向的電場分量通過的光學元件 |
 | 馬呂斯定律 | Malus's law | 通過偏振片的光強 = 原強度 × cos²θ |
 | 圓偏振 | circular polarization | 電場方向隨傳播不斷旋轉的偏振 |
+| 非線性光學晶體 | nonlinear optical crystal | 能讓光子分裂或合併、改變顏色的晶體，如 BBO |
+| BBO | beta-barium borate | 偏硼酸鋇，最常用來產生糾纏光子對的晶體 |

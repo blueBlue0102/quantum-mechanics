@@ -67,7 +67,7 @@
 - ⬜ 15 全同粒子：費米子、玻色子、包立不相容原理
 
 ## 五、量子的「怪」
-- ⬜ 16 糾纏
+- 🟨 16 糾纏 → [notes/16-entanglement.md](notes/16-entanglement.md)
 - 🟨 17 EPR 悖論與貝爾不等式 → [notes/17-bell-inequality.md](notes/17-bell-inequality.md)
 - ⬜ 18 退相干
 - ⬜ 19 詮釋之爭：哥本哈根、多世界、隱變量、QBism…
