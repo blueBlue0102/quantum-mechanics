@@ -25,7 +25,8 @@
 | Mollon2002 | J. D. Mollon, "The origins of the concept of interference," *Phil. Trans. R. Soc. A* 360, 807–819 (2002) | 10.1098/rsta.2001.0968 | | | 出版商版權 | 科學史論文：楊氏干涉概念的起源 |
 | Taylor1909 | G. I. Taylor, "Interference fringes with feeble light," *Proc. Camb. Phil. Soc.* 15, 114 (1909) | | | | 公有領域（年代） | 未找到可靠線上版本 |
 | Jonsson1961 | C. Jönsson, "Elektroneninterferenzen an mehreren künstlich hergestellten Feinspalten," *Z. Phys.* 161, 454 (1961) | 10.1007/BF01342460 | | | 出版商版權 | 德文 |
-| Grangier1986 | P. Grangier, G. Roger, A. Aspect, "Experimental evidence for a photon anticorrelation effect on a beam splitter," *Europhys. Lett.* 1, 173 (1986) | 10.1209/0295-5075/1/4/004 | | | 出版商版權 | |
+| Grangier1986 | P. Grangier, G. Roger, A. Aspect, "Experimental evidence for a photon anticorrelation effect on a beam splitter," *Europhys. Lett.* 1, 173 (1986) | 10.1209/0295-5075/1/4/004 | | | 出版商版權 | 鈣原子串級＋預告；α = 0.18 ± 0.06，違反古典下限 >13σ（讀過課程網站轉貼的掃描全文） |
+| Thorn2004 | J. J. Thorn, M. S. Neel, V. W. Donato, G. S. Bergreen, R. E. Davies, M. Beck, "Observing the quantum behavior of light in an undergraduate laboratory," *Am. J. Phys.* 72, 1210–1219 (2004) | 10.1119/1.1737397 | | | 出版商版權 | Grangier 1986 的 SPDC 版重做；g⁽²⁾(0) = 0.0177 ± 0.0026，377σ（只讀摘要） |
 | Merli1976 | P. G. Merli, G. F. Missiroli, G. Pozzi, "On the statistical aspect of electron interference phenomena," *Am. J. Phys.* 44, 306–307 (1976) | 10.1119/1.10184 | | | 出版商版權 | 低強度電子逐顆累積條紋（早於 Tonomura） |
 | Tonomura1989 | A. Tonomura et al., "Demonstration of single-electron buildup of an interference pattern," *Am. J. Phys.* 57, 117 (1989) | 10.1119/1.16104 | | | 出版商版權 | |
 | Scully1991 | M. O. Scully, B.-G. Englert, H. Walther, "Quantum optical tests of complementarity," *Nature* 351, 111 (1991) | 10.1038/351111a0 | | | 出版商版權 | |
