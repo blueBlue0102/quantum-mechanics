@@ -96,6 +96,10 @@
 | EPR1935 | A. Einstein, B. Podolsky, N. Rosen, "Can quantum-mechanical description of physical reality be considered complete?," *Phys. Rev.* 47, 777 (1935) | 10.1103/PhysRev.47.777 |  |  | 出版商版權 |  |
 | Bell1964 | J. S. Bell, "On the Einstein Podolsky Rosen paradox," *Physics Physique Fizika* 1, 195 (1964) | 10.1103/PhysicsPhysiqueFizika.1.195 |  |  | 出版商版權 |  |
 | CHSH1969 | J. F. Clauser, M. A. Horne, A. Shimony, R. A. Holt, "Proposed experiment to test local hidden-variable theories," *PRL* 23, 880 (1969) | 10.1103/PhysRevLett.23.880 |  |  | 出版商版權 |  |
+| KocherCommins1967 | C. A. Kocher, E. D. Commins, "Polarization correlation of photons emitted in an atomic cascade," *PRL* 18, 575 (1967) | 10.1103/PhysRevLett.18.575 |  |  | 出版商版權 | 第一次觀測糾纏光子對（鈣原子串級）；只讀摘要 |
+| Kocher2024 | C. A. Kocher, "Quantum entanglement of optical photons: the first experiment, 1964–67," *Front. Quantum Sci. Technol.* 3, 1451239 (2024) | 10.3389/frqst.2024.1451239 |  |  | CC BY 4.0 | 評論（當事人回顧） |
+| LambScully1969 | W. E. Lamb Jr., M. O. Scully, "The photoelectric effect without photons," in *Polarisation, matière et rayonnement* (Presses Universitaires de France, 1969) | |  |  | 出版商版權 | 書籍章節；NASA NTRS 19690054849 有書目；光電效應的半古典解釋 ⚠️ 書目未經 Crossref 核對 |
+| ScullySargent1972 | M. O. Scully, M. Sargent III, "The concept of the photon," *Physics Today* 25(3), 38 (1972) | |  |  | 出版商版權 | 評論；提到 Wentzel 1927 不用光量子解釋光電效應 ⚠️ 作者與標題依記憶，DOI 未核對 |
 | FreedmanClauser1972 | S. J. Freedman, J. F. Clauser, "Experimental test of local hidden-variable theories," *PRL* 28, 938 (1972) | 10.1103/PhysRevLett.28.938 |  |  | 出版商版權 |  |
 | Tsirelson1980 | B. S. Cirel'son, "Quantum generalizations of Bell's inequality," *Lett. Math. Phys.* 4, 93 (1980) | 10.1007/BF00417500 |  |  | 出版商版權 |  |
 | Aspect1982 | A. Aspect, J. Dalibard, G. Roger, "Experimental test of Bell's inequalities using time-varying analyzers," *PRL* 49, 1804 (1982) | 10.1103/PhysRevLett.49.1804 |  |  | 出版商版權 |  |
