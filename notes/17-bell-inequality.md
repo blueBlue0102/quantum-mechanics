@@ -90,6 +90,7 @@
 
 | 年份 | 實驗 | 意義 | 來源 |
 |---|---|---|---|
+| 1967 | Kocher & Commins | 第一次觀測到糾纏光子對：鈣原子兩階段串級放出綠光、紫光兩顆光子，在原子相反兩側偵測偏振相關；還不是貝爾測試（只量了兩人角度相同、垂直的情況） | [Kocher & Commins 1967; Kocher 2024] |
 | 1972 | Freedman & Clauser | 第一個貝爾測試，結果違反不等式 | [Freedman & Clauser 1972] |
 | 1982 | Aspect 等 | 光子飛行途中快速切換測量設定，處理區域性漏洞 | [Aspect 1982] |
 | 1998 | Weihs 等 | 「嚴格愛因斯坦區域性條件」下的違反 | [Weihs 1998] |
@@ -219,6 +220,8 @@
 - **[EPR 1935]** A. Einstein, B. Podolsky, N. Rosen, "Can quantum-mechanical description of physical reality be considered complete?," *Phys. Rev.* **47**, 777 (1935). doi:10.1103/PhysRev.47.777
 - **[Bell 1964]** J. S. Bell, "On the Einstein Podolsky Rosen paradox," *Physics Physique Fizika* **1**, 195 (1964). doi:10.1103/PhysicsPhysiqueFizika.1.195
 - **[CHSH 1969]** J. F. Clauser, M. A. Horne, A. Shimony, R. A. Holt, "Proposed experiment to test local hidden-variable theories," *Phys. Rev. Lett.* **23**, 880 (1969). doi:10.1103/PhysRevLett.23.880
+- **[Kocher & Commins 1967]** C. A. Kocher, E. D. Commins, "Polarization correlation of photons emitted in an atomic cascade," *Phys. Rev. Lett.* **18**, 575 (1967). doi:10.1103/PhysRevLett.18.575
+- **[Kocher 2024]** C. A. Kocher, "Quantum entanglement of optical photons: the first experiment, 1964–67," *Front. Quantum Sci. Technol.* **3**, 1451239 (2024). doi:10.3389/frqst.2024.1451239（當事人回顧，評論）
 - **[Freedman & Clauser 1972]** S. J. Freedman, J. F. Clauser, "Experimental test of local hidden-variable theories," *Phys. Rev. Lett.* **28**, 938 (1972). doi:10.1103/PhysRevLett.28.938
 - **[Tsirelson 1980]** B. S. Cirel'son, "Quantum generalizations of Bell's inequality," *Lett. Math. Phys.* **4**, 93 (1980). doi:10.1007/BF00417500
 - **[Aspect 1982]** A. Aspect, J. Dalibard, G. Roger, "Experimental test of Bell's inequalities using time-varying analyzers," *Phys. Rev. Lett.* **49**, 1804 (1982). doi:10.1103/PhysRevLett.49.1804
